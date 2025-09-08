@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dniellu · Portfolio</title>
+  <style>
+    body {font-family: system-ui,-apple-system,Segoe UI,Roboto;
+          max-width: 900px; margin: 40px auto; padding: 0 16px;}
+    header {display: flex; justify-content: space-between; align-items: center;}
+    .grid {display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+           gap: 16px; margin-top: 16px}
+    .card {border: 1px solid #e5e7eb; border-radius: 16px; padding: 16px;
+           text-decoration: none; color: inherit;}
+    .card h3 {margin: 0 0 8px 0}
+    .tag {font-size: 12px; border: 1px solid #e5e7eb; border-radius: 999px;
+          padding: 2px 8px; margin-right: 6px}
+    footer {margin-top: 32px; color: #6b7280; font-size: 14px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dniellu</h1>
+    <nav><a href="https://github.com/Dniellu">GitHub</a></nav>
+  </header>
+  <p>📌 我的專案作品集：Web · IoT · Data Science</p>
+
+  <section class="grid">
+    <a class="card" href="https://github.com/Dniellu/YoubikeWeb">
+      <h3>Youbike 系統</h3>
+      <p>共享單車資訊平台，整合地圖 API 與 YouBike 開放資料</p>
+      <div><span class="tag">JavaScript</span><span class="tag">API</span></div>
+    </a>
+    <a class="card" href="https://github.com/Dniellu/My-web">
+      <h3>My Web</h3>
+      <p>前端互動網頁設計與功能展示</p>
+      <div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+    </a>
+    <a class="card" href="https://github.com/Dniellu/Dniellu-Data-Science-Repository">
+      <h3>Data Science Repository</h3>
+      <p>Python 資料分析與視覺化專案集合</p>
+      <div><span class="tag">Python</span><span class="tag">Data Science</span></div>
+    </a>
+  </section>
+
+  <footer>© <span id="y"></span> Dniellu</footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
